@@ -1,5 +1,5 @@
 {
-  "name": "jspdf",
+  "name": "@contrail/jspdf",
   "version": "3.0.3",
   "homepage": "https://github.com/parallax/jsPDF",
   "description": "PDF Document creation from JavaScript",
