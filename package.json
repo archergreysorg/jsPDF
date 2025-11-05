@@ -1,6 +1,6 @@
 {
   "name": "@contrail/jspdf",
-  "version": "3.0.3",
+  "version": "3.0.6",
   "homepage": "https://github.com/parallax/jsPDF",
   "description": "PDF Document creation from JavaScript",
   "main": "dist/jspdf.node.min.js",

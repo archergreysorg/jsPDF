@@ -2975,7 +2975,9 @@ function jsPDF(options) {
     }
   });
 
-  var buildDocument = (API.__private__.buildDocument = function() {
+  var buildDocument = (API.__private__.buildDocument = function(
+    asArray = false
+  ) {
     resetDocument();
     setOutputDestination(content);
 
@@ -2997,6 +2999,13 @@ function jsPDF(options) {
     out("%%EOF");
 
     setOutputDestination(pages[currentPage]);
+
+    if (asArray) {
+      for (let index = 0; index < content.length - 1; index++) {
+        content[index] += "\n";
+      }
+      return content;
+    }
 
     return content.join("\n");
   });
@@ -3051,6 +3060,8 @@ function jsPDF(options) {
       case "save":
         API.save(options.filename);
         break;
+      case "stringArray":
+        return buildDocument(true);
       case "arraybuffer":
         return getArrayBuffer(buildDocument());
       case "blob":
