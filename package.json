@@ -1,6 +1,6 @@
 {
-  "name": "jspdf",
-  "version": "3.0.3",
+  "name": "@contrail/jspdf",
+  "version": "3.0.7",
   "homepage": "https://github.com/parallax/jsPDF",
   "description": "PDF Document creation from JavaScript",
   "main": "dist/jspdf.node.min.js",
@@ -21,8 +21,6 @@
     "README.md",
     "LICENSE"
   ],
-  "typings": "types/index.d.ts",
-  "types": "types/index.d.ts",
   "keywords": [
     "pdf"
   ],

@@ -845,6 +845,7 @@ declare module "jspdf" {
       type: "dataurl" | "datauri",
       options?: { filename?: string }
     ): boolean;
+    output(type: "stringArray"): string[];
     pdfEscape(text: string, flags: any): string;
     path(lines?: any[], style?: string): jsPDF;
     rect(
